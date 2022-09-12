@@ -12,6 +12,7 @@ By Ana
 
 # Cancelar o Pedido
 ![image](https://user-images.githubusercontent.com/84486266/189555183-b62af47b-9cf5-4fb2-b048-0f9956bc1057.png)
+![image](https://user-images.githubusercontent.com/112666463/189554405-da7be52b-6928-4fd9-9d75-aeddcfae5011.png)
 ![image](https://user-images.githubusercontent.com/112666463/189554419-e552f5bc-d229-4b16-8b51-bab37ade42bf.png)
 
 By Ana
