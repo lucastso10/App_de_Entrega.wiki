@@ -1,5 +1,8 @@
 # Fazer um Pedido (Lucas Teixeira Soares)
-![image](https://user-images.githubusercontent.com/84486266/189555143-3aafa0b5-d4aa-4fd0-9514-8d91e882e5c7.png)
-![image](https://user-images.githubusercontent.com/112666463/189554380-557821d9-9ea8-40d2-b7c0-6172ce003773.png)
+![image](https://user-images.githubusercontent.com/84486266/193362059-705395cb-1f1b-43e4-b11c-cbfb3ec3c702.png)
+![image](https://user-images.githubusercontent.com/84486266/193362164-04eef294-eac5-41f0-a70a-07c167ed347e.png)
+![image](https://user-images.githubusercontent.com/84486266/193362288-313d4c00-6eb3-4527-a68a-ba0afba5c101.png)
+![image](https://user-images.githubusercontent.com/84486266/193362352-0c755761-b794-4111-b601-bf655be71223.png)
+
 
 # Cancelar Pedido (Ana Luisa Tsunematsu Ferreira)
