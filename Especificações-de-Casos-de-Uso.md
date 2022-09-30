@@ -13,7 +13,7 @@
 # Cancelar Pedido (Ana Luisa Tsunematsu Ferreira)
 
 ## Especificações
-![image](https://user-images.githubusercontent.com/112666463/193364014-5abb3bce-6cc1-4f20-afa8-c5a4f2e49898.png)
+![image](https://user-images.githubusercontent.com/112666463/193364388-39827a2b-160c-4dfa-8f82-8a9fbf190c11.png)
 ## Fluxo Principal
 ![image](https://user-images.githubusercontent.com/112666463/193364064-e43dfbbc-dc1e-4535-878c-61ad6fdd38b0.png)
 ## Fluxo alternativo
