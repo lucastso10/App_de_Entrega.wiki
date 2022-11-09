@@ -13,12 +13,12 @@
 # Cancelar Pedido (Ana Luisa Tsunematsu Ferreira)
 
 ## Especificações
-![image](https://user-images.githubusercontent.com/112666463/193364388-39827a2b-160c-4dfa-8f82-8a9fbf190c11.png)
+![image](https://user-images.githubusercontent.com/112666463/200930183-124f7d74-a9b2-4c1a-82c7-a2a282734281.png)
 ## Fluxo Principal
-![image](https://user-images.githubusercontent.com/112666463/193364064-e43dfbbc-dc1e-4535-878c-61ad6fdd38b0.png)
+![image](https://user-images.githubusercontent.com/112666463/200930110-bb1e60ba-1576-45b0-be8f-746e62df9fdb.png)
 ## Fluxo alternativo
-![image](https://user-images.githubusercontent.com/112666463/193364490-55b90107-b762-41d7-9ea1-5dfa15ee4230.png)
+![image](https://user-images.githubusercontent.com/112666463/200930290-2a618d80-f141-423a-9b43-88fa70fbe6ce.png)
 ## Protótipo
-![image](https://user-images.githubusercontent.com/112666463/193364286-0a4e161d-c4ec-4c6f-8e1f-72264e9ed832.png)
+![image](https://user-images.githubusercontent.com/112666463/200929981-fb172752-b702-4bcf-9332-295d6502dd7f.png)
 
 
