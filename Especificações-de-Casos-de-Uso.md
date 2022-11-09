@@ -1,4 +1,4 @@
-# Fazer um Pedido (Lucas Teixeira Soares)
+# Fazer Pedido (Lucas Teixeira Soares)
 
 ## Especificações
 ![image](https://user-images.githubusercontent.com/84486266/193362059-705395cb-1f1b-43e4-b11c-cbfb3ec3c702.png)
