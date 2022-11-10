@@ -12,10 +12,7 @@
 ### Restaurante não confirma o pedido
 ![image](https://user-images.githubusercontent.com/84486266/200972557-9ccb1af4-8801-4d92-89c4-b7e9ea6a6d57.png)
 ## Diagrama sequencial
-
-
-
-
+![image](https://user-images.githubusercontent.com/84486266/200974202-d13ef47a-7ce3-4bc1-b87c-06d38e1f6a51.png)
 
 # Cancelar Pedido (Ana Luisa Tsunematsu Ferreira)
 
