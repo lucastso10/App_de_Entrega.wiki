@@ -11,6 +11,8 @@
 ![image](https://user-images.githubusercontent.com/84486266/200972515-ae0d5b7a-6fb6-45e2-86bd-8c1385ad9ce3.png)
 ### Restaurante não confirma o pedido
 ![image](https://user-images.githubusercontent.com/84486266/200972557-9ccb1af4-8801-4d92-89c4-b7e9ea6a6d57.png)
+## Diagrama sequencial
+
 
 
 
