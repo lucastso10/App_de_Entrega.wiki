@@ -1,13 +1,18 @@
 # Fazer Pedido (Lucas Teixeira Soares)
 
 ## Especificações
-![image](https://user-images.githubusercontent.com/84486266/193362059-705395cb-1f1b-43e4-b11c-cbfb3ec3c702.png)
+![image](https://user-images.githubusercontent.com/84486266/200972370-90afbc7e-1d0d-4831-bfe5-1a6cf44f3a51.png)
 ## Fluxo principal
-![image](https://user-images.githubusercontent.com/84486266/193362164-04eef294-eac5-41f0-a70a-07c167ed347e.png)
-## Fluxo alternativo
-![image](https://user-images.githubusercontent.com/84486266/193362288-313d4c00-6eb3-4527-a68a-ba0afba5c101.png)
-## Protótipo
-![image](https://user-images.githubusercontent.com/84486266/193362352-0c755761-b794-4111-b601-bf655be71223.png)
+![image](https://user-images.githubusercontent.com/84486266/200972389-eb3d177a-7526-4cf4-9091-f31796530364.png)
+## Fluxos alternativos
+### Cliente não cadastrado
+![image](https://user-images.githubusercontent.com/84486266/200972421-a6113186-bcc2-417a-a5a9-d01d86482e61.png)
+### Problema na confirmação do pagamento
+![image](https://user-images.githubusercontent.com/84486266/200972515-ae0d5b7a-6fb6-45e2-86bd-8c1385ad9ce3.png)
+### Restaurante não confirma o pedido
+![image](https://user-images.githubusercontent.com/84486266/200972557-9ccb1af4-8801-4d92-89c4-b7e9ea6a6d57.png)
+
+
 
 
 # Cancelar Pedido (Ana Luisa Tsunematsu Ferreira)
