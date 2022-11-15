@@ -22,7 +22,5 @@
 ![image](https://user-images.githubusercontent.com/112666463/200930290-2a618d80-f141-423a-9b43-88fa70fbe6ce.png)
 ## Protótipo
 ![image](https://user-images.githubusercontent.com/112666463/200929981-fb172752-b702-4bcf-9332-295d6502dd7f.png)
-## Diagrama sequencial
-![image](https://user-images.githubusercontent.com/112666463/200940930-91859bf3-9815-42b5-8fcc-a1430af08761.png)
 
 
