@@ -1,1 +1,1 @@
-![](https://cdn.discordapp.com/attachments/298508488034746368/1039829402730643486/Captura_de_tela_de_2022-11-08_19-38-36.png)
+![image](https://user-images.githubusercontent.com/84486266/203428927-9fea1356-7adf-4746-8126-e8ae1beefd67.png)
