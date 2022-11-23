@@ -8,5 +8,5 @@
 ## Diagrama de sequencia
 ![image](https://user-images.githubusercontent.com/84486266/203435806-17f38e80-8be9-4e55-8979-cf2fac98c9af.png)
 ## Diagrama de classes
-![image](https://user-images.githubusercontent.com/84486266/203628996-ded75ec2-c19f-4cf6-b29c-8fd361475e5c.png)
+![image](https://user-images.githubusercontent.com/84486266/203629097-7e2b2634-7afc-4c4d-b7ed-0978b76ee843.png)
 
