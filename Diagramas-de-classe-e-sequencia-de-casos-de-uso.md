@@ -2,7 +2,7 @@
 ## Diagrama de sequencia
 ![image](https://user-images.githubusercontent.com/84486266/203441957-59d17178-fdb0-417f-b537-58157c1f3ab8.png)
 ## Diagrama de classes
-![image](https://user-images.githubusercontent.com/84486266/203444156-88a2fbcd-8c40-43ef-bd4d-609c72338f31.png)
+![image](https://user-images.githubusercontent.com/84486266/203625365-216c27f2-501a-41ec-a031-33eea4f160c7.png)
 
 # Cancelar pedido (Ana Luisa Tsunematsu Ferreira)
 ## Diagrama de sequencia
