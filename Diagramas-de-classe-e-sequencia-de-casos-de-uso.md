@@ -1,6 +1,6 @@
 # Fazer Pedido (Lucas Teixeira Soares)
 ## Diagrama de sequencia
-![image](https://user-images.githubusercontent.com/84486266/203441957-59d17178-fdb0-417f-b537-58157c1f3ab8.png)
+![image](https://user-images.githubusercontent.com/84486266/203628665-a6a90158-bb2f-41b5-ab05-b1ffc730b3df.png)
 ## Diagrama de classes
 ![image](https://user-images.githubusercontent.com/84486266/203625365-216c27f2-501a-41ec-a031-33eea4f160c7.png)
 
